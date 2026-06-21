@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+.glass-header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Premium glass modal (bottom sheet) */
+.glass-modal {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.15);
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f0f6ff;
+  color: hsl(220, 15%, 20%);
+  overflow: hidden;
+}
+
+/* Restore Ionic's fixed app shell so that layout positioning works correctly */
+ion-app {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100% !important;
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+/* Enable internal scrolling on the active page wrapper inside the Ionic shell */
+ion-app > div, .ion-page {
+  height: 100% !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Primary — solid blue */
+.bg-primary {
+  background: radial-gradient(ellipse at 50% 0%, #2563eb 0%, #1d4ed8 60%, #1e40af 100%);
+}
+.text-primary { color: #1d4ed8; }
+.border-primary { border-color: #1d4ed8; }
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(29, 78, 216, 0.12);
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(29, 78, 216, 0.08);
+}
+
+/* Card hover lift */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(29, 78, 216, 0.15);
+}
+
+/* Modal backdrop */
+.modal-backdrop {
+  background: rgba(0,0,0,0.35);
+}
+
+/* Smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* Premium UI Utilities */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.premium-shadow {
+  box-shadow: 0 10px 40px -10px rgba(29, 78, 216, 0.15), 0 4px 12px -5px rgba(0, 0, 0, 0.08);
+}
+
+.active-scale:active {
+  transform: scale(0.96);
+  transition: transform 0.1s;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.6);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "SewaMobilYuk",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
